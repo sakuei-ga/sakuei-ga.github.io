@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sakuei | Portfolio</title>
+  <meta name="description" content="sakuei のポートフォリオ。制作したWebサービスとHTMLゲームを紹介しています。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">sakuei</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#services">Web Services</a>
+        <a href="#games">Games</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ヒーロー ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-hello">Hello, I'm</p>
+        <h1 class="hero-name">sakuei</h1>
+        <p class="hero-tagline">Webサービスとブラウザゲームを作っています。</p>
+      </div>
+    </section>
+
+    <!-- ===== 自己紹介 ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about">
+          <!-- 画像を使う場合: images/avatar.png を置いて下の div を <img src="images/avatar.png" alt="" class="avatar"> に置き換え -->
+          <div class="avatar avatar-placeholder" aria-hidden="true">S</div>
+          <div class="about-text">
+            <p>
+              ここに自己紹介を書きます。どんなことをしている人か、何が好きか、
+              どんなものを作りたいかなどを2〜3行で。
+            </p>
+            <ul class="skills">
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+            </ul>
+            <ul class="links">
+              <li><a href="https://github.com/sakuei-ga" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="#" target="_blank" rel="noopener">X (Twitter)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Webサービス ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Web Services</h2>
+        <p class="section-lead">作ったWebサービスの一覧です。</p>
+        <div class="card-grid" id="services-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== ゲーム ===== -->
+    <section id="games" class="section">
+      <div class="container">
+        <h2 class="section-title">Games</h2>
+        <p class="section-lead">ブラウザですぐ遊べるHTMLゲームです。</p>
+        <div class="card-grid" id="games-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> sakuei</p>
+    </div>
+  </footer>
+
+  <!-- 作品データ（ここを編集して作品を追加） -->
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
